@@ -8,54 +8,16 @@
 </head>
 <body>
     <main class="page">
-        <section class="gallery" aria-label="Responsive animal photo gallery">
-            <button class="gallery-item tall" type="button" data-title="Jellyfish">
-                <img src="https://images.unsplash.com/photo-1545671913-b89ac1b4ac10?auto=format&fit=crop&w=700&q=80" alt="Glowing jellyfish floating in dark blue water">
-            </button>
+        <section class="gallery" aria-label="Animal photo gallery">
+            <img class="gallery-image" src="" alt="">
+            <p class="gallery-title"></p>
 
-            <button class="gallery-item wide hero" type="button" data-title="Clownfish">
-                <img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=1200&q=80" alt="Orange clownfish swimming underwater">
-            </button>
-
-            <button class="gallery-item" type="button" data-title="Macaw">
-                <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=700&q=80" alt="Colorful blue and yellow macaw">
-            </button>
-
-            <button class="gallery-item" type="button" data-title="Squirrel">
-                <img src="https://images.unsplash.com/photo-1507666405895-422eee7d517f?auto=format&fit=crop&w=700&q=80" alt="Small squirrel standing in dramatic light">
-            </button>
-
-            <button class="gallery-item" type="button" data-title="Grey Cat">
-                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=700&q=80" alt="Grey cat looking sideways near green leaves">
-            </button>
-
-            <button class="gallery-item tall" type="button" data-title="Red Cardinal">
-                <img src="https://images.unsplash.com/photo-1549608276-5786777e6587?auto=format&fit=crop&w=700&q=80" alt="Red cardinal perched on thin branches">
-            </button>
-
-            <button class="gallery-item tall" type="button" data-title="Red Panda">
-                <img src="https://images.unsplash.com/photo-1459262838948-3e2de6c1ec80?auto=format&fit=crop&w=700&q=80" alt="Red panda leaning around a tree trunk">
-            </button>
-
-            <button class="gallery-item tall" type="button" data-title="Tree Frog">
-                <img src="https://images.unsplash.com/photo-1524668951403-d44b28200ce0?auto=format&fit=crop&w=700&q=80" alt="Bright green frog climbing a red flower">
-            </button>
-
-            <button class="gallery-item" type="button" data-title="Antelope">
-                <img src="https://images.unsplash.com/photo-1484406566174-9da000fda645?auto=format&fit=crop&w=700&q=80" alt="Antelope looking toward the camera">
-            </button>
-
-            <button class="gallery-item circle" type="button" data-title="Bald Eagle">
-                <img src="https://images.unsplash.com/photo-1544648720-132573cb590d?auto=format&fit=crop&w=500&q=80" alt="Bald eagle flying through misty air">
-            </button>
+            <div class="gallery-controls">
+                <button class="gallery-button previous-image" type="button">Previous</button>
+                <button class="gallery-button next-image" type="button">Next</button>
+            </div>
         </section>
     </main>
-
-    <div class="lightbox" aria-hidden="true">
-        <button class="close-lightbox" type="button" aria-label="Close preview">&times;</button>
-        <img class="lightbox-image" src="" alt="">
-        <p class="lightbox-title"></p>
-    </div>
 
     <script src="app.js"></script>
 </body>
